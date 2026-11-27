@@ -1,0 +1,11 @@
+{
+  "name": "nist-sp811-units",
+  "description": "Exact SI 2019 & NIST SP 811 / ISO 80000-1 / IEC 80000-13 / UCUM unit conversion engine with 7-vector dimensional validation.",
+  "authors": [
+    "Islam Ayoub"
+  ],
+  "homepage": "https://utilvo.com/unit-converter",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026, Islam Ayoub (Utilvo)",
+  "targetType": "library"
+}

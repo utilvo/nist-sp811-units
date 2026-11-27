@@ -1,0 +1,40 @@
+publiccodeYmlVersion: "0.4"
+name: nist-sp811-units
+url: "https://github.com/utilvo/nist-sp811-units"
+landingURL: "https://utilvo.com/unit-converter"
+softwareVersion: "1.0.0"
+releaseDate: "2026-11-27"
+platforms:
+  - web
+  - linux
+  - windows
+  - mac
+categories:
+  - data-analytics
+  - scientific-research
+developmentStatus: stable
+softwareType: library
+legal:
+  license: MIT
+maintenance:
+  type: internal
+  contacts:
+    - name: Islam Ayoub
+      email: info@utilvo.com
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+description:
+  en:
+    genericName: Metrological Unit Conversion Library
+    shortDescription: Exact SI 2019 & NIST SP 811 / ISO 80000-1 / UCUM dimensional unit conversion engine.
+    longDescription: >
+      Zero-dependency metrological unit conversion library implementing exact 2019 BIPM SI defining
+      constants, NIST Special Publication 811 Appendix B conversion factors, IEC 80000-13 binary prefixes,
+      and UCUM clinical laboratory molar-mass conversions with 7-vector SI dimensional validation.
+    features:
+      - Exact NIST SP 811 Appendix B conversion factors
+      - 7-dimensional SI exponent homogeneity checking
+      - Affine thermodynamic temperature scales (K, degC, degF, degR)
+      - IEC 80000-13 binary vs SI decimal information prefixes

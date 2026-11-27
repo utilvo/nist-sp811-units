@@ -1,0 +1,27 @@
+{
+  "name": "nist-sp811-units",
+  "version": "1.0.0",
+  "description": "Exact SI 2019 & NIST SP 811 / ISO 80000-1 / IEC 80000-13 / UCUM unit conversion engine with 7-vector dimensional homogeneity checking.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "scripts": {
+    "test": "node test/units.test.mjs"
+  },
+  "homepage": "https://utilvo.com/unit-converter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/utilvo/nist-sp811-units.git"
+  },
+  "license": "MIT",
+  "author": "Islam Ayoub <info@utilvo.com>",
+  "keywords": [
+    "nist-sp811",
+    "iso-80000",
+    "si-units",
+    "ucum",
+    "unit-conversion",
+    "dimensional-analysis",
+    "metrology"
+  ]
+}

@@ -1,0 +1,21 @@
+version: "1.0.0"
+description: "NIST SP 811, ISO 80000-1, and BIPM SI sensor telemetry unit conversion routines (pressure, temperature, length, mass) with dimensional validation for ESP-IDF."
+url: "https://utilvo.com/unit-converter"
+repository: "https://github.com/utilvo/nist-sp811-units.git"
+issues: "https://github.com/utilvo/nist-sp811-units/issues"
+license: "MIT"
+targets:
+  - esp32
+  - esp32s2
+  - esp32s3
+  - esp32c3
+  - esp32c6
+  - esp32p4
+dependencies:
+  idf: ">=4.4"
+tags:
+  - metrology
+  - si-units
+  - nist
+  - sensor
+  - conversion
