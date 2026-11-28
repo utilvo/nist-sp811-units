@@ -36,10 +36,18 @@ export const SI_DEFINING_CONSTANTS_2019: Readonly<{
   AVOGADRO_CONSTANT_PER_MOL: number;
   CESIUM_HYPERFINE_HZ: 9192631770;
   LUMINOUS_EFFICACY_LM_PER_W: 683;
-}> = _SI;
+}> = _SI as unknown as Readonly<{
+  SPEED_OF_LIGHT_M_PER_S: 299792458;
+  PLANCK_CONSTANT_J_S: number;
+  ELEMENTARY_CHARGE_C: number;
+  BOLTZMANN_CONSTANT_J_PER_K: number;
+  AVOGADRO_CONSTANT_PER_MOL: number;
+  CESIUM_HYPERFINE_HZ: 9192631770;
+  LUMINOUS_EFFICACY_LM_PER_W: 683;
+}>;
 
 /** Registry of NIST SP 811, ISO 80000-1, and IEC 80000-13 unit definitions. */
-export const UNITS: Readonly<Record<string, UnitDefinition>> = _UNITS;
+export const UNITS: Readonly<Record<string, UnitDefinition>> = _UNITS as unknown as Readonly<Record<string, UnitDefinition>>;
 
 /** Returns true if two units share identical 7-vector SI dimensional exponents `[L, M, T, I, Θ, N, J]`. */
 export function areDimensionsCompatible(unitA: string, unitB: string): boolean {
